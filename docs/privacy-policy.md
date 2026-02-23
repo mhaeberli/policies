@@ -2,12 +2,12 @@
 
 **Effective date:** 2026-02-22
 
-This Privacy Policy applies to the **Martin Personal Alerts (OpenClaw)** messaging program (the “Program”).
+This Privacy Policy applies to the **Martin Personal Alerts** messaging program (the “Program”).
 
 ## 1) Who operates this Program
 The Program is operated by a single individual for personal/hobby use.
 
-- **Program name:** Martin Personal Alerts (OpenClaw)
+- **Program name:** Martin Personal Alerts
 - **Contact:** mhaeberli@gmail.com
 
 ## 2) What data is collected

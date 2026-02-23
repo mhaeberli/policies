@@ -2,7 +2,7 @@
 
 **Effective date:** 2026-02-22
 
-These Terms and Conditions apply to the **Martin Personal Alerts (OpenClaw)** SMS program (the “Program”).
+These Terms and Conditions apply to the **Martin Personal Alerts** SMS program (the “Program”).
 
 ## 1) Program description
 The Program sends personal/hobby automation notifications (for example: reminders, health/status alerts, and account/automation notices) to enrolled phone numbers controlled by the Program operator.
